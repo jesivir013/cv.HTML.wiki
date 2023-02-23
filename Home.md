@@ -1,4 +1,3 @@
-Welcome to the cv.HTML wiki!
 <html> <head> 
     <title> mi cv </title>
 </head>
